@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kuwabata Hironori's personal website">
+    <title>Kuwabata Hironori | Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="#home" class="brand">KUWAHATA HIRONORI</a>
+
+    <nav class="main-nav">
+        <a href="#about" data-i18n="navAbout">プロフィール</a>
+        <a href="#hobbies" data-i18n="navHobbies">趣味</a>
+        <a href="#university" data-i18n="navUniversity">大学生活</a>
+        <a href="#projects" data-i18n="navProjects">制作サイト</a>
+        <a href="#miyazaki" data-i18n="navMiyazaki">宮崎県の紹介</a>
+    </nav>
+
+    <select id="language" aria-label="Language">
+        <option value="ja">日本語</option>
+        <option value="zh">繁體中文</option>
+        <option value="en">English</option>
+    </select>
+</header>
+
+<main>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">PERSONAL WEBSITE</p>
+
+            <h1>桑畑 弘徳</h1>
+
+            <p class="hero-name">Kuwahata Hironori</p>
+
+            <p class="hero-description" data-i18n="heroText">
+                学びと新しい挑戦を通して、自分の可能性を広げています。
+            </p>
+
+            <a href="#about" class="primary-button" data-i18n="heroButton">
+                プロフィールを見る ↓
+            </a>
+        </div>
+
+        <div class="hero-decoration" aria-hidden="true">
+            <span>KH</span>
+        </div>
+    </section>
+
+
+    <!-- ABOUT ME -->
+    <section class="section about-section" id="about">
+
+        <div class="section-heading">
+            <p class="section-kicker">01 / PROFILE</p>
+            <h2 data-i18n="aboutTitle">自己紹介</h2>
+        </div>
+
+        <div class="profile-layout">
+
+            <div class="profile-monogram">KH</div>
+
+            <div class="profile-copy">
+
+                <h3 data-i18n="aboutLead">
+                    はじめまして。桑畑弘徳です。
+                </h3>
+
+                <p data-i18n="aboutText">
+                    現在、台湾の大学に通っています。
+                    日々の学びやさまざまな経験を通して、
+                    専門知識だけでなく、新しい視点や考え方も
+                    身につけたいと考えています。
+                </p>
+
+                <dl class="profile-facts">
+
+                    <div>
+                        <dt data-i18n="factName">名前</dt>
+                        <dd>桑畑 弘徳</dd>
+                    </div>
+
+                    <div>
+                        <dt>Romanization</dt>
+                        <dd>Kuwahata Hironori</dd>
+                    </div>
+
+                    <div>
+                        <dt data-i18n="factStudy">在学</dt>
+                        <dd data-i18n="factStudyValue">台湾の大学</dd>
+                    </div>
+
+                    <div>
+                        <dt data-i18n="factGrad">卒業予定</dt>
+                        <dd data-i18n="factGradValue">2027年6月</dd>
+                    </div>
+
+                </dl>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- HOBBIES -->
+    <section class="section hobbies-section" id="hobbies">
+
+        <div class="section-heading">
+            <p class="section-kicker">02 / INTERESTS</p>
+            <h2 data-i18n="hobbiesTitle">趣味・興味</h2>
+        </div>
+
+        <p class="section-intro" data-i18n="hobbiesIntro">
+            知識を深めることも、体を動かすことも好きです。
+            現在、特に関心を持っていることを紹介します。
+        </p>
+
+        <div class="hobby-grid">
+
+            <article class="hobby-card card-yellow">
+                <span class="hobby-symbol">Aa</span>
+                <h3 data-i18n="englishTitle">英語の勉強</h3>
+                <p data-i18n="englishText">
+                    語彙や文法、自然な表現を学び、
+                    英語でより円滑にコミュニケーションできる力を伸ばしています。
+                </p>
+            </article>
+
+            <article class="hobby-card card-blue">
+                <span class="hobby-symbol">&lt;/&gt;</span>
+                <h3 data-i18n="programmingTitle">プログラミング</h3>
+                <p data-i18n="programmingText">
+                    コードを書きながら仕組みを理解し、
+                    自分のアイデアを実際に動くものにすることに面白さを感じています。
+                </p>
+            </article>
+
+            <article class="hobby-card card-red">
+                <span class="hobby-symbol">＋</span>
+                <h3 data-i18n="accountingTitle">会計の勉強</h3>
+                <p data-i18n="accountingText">
+                    会計の基礎を学び、企業のお金の流れや
+                    経営活動を数字から理解することに取り組んでいます。
+                </p>
+            </article>
+
+            <article class="hobby-card card-cream">
+                <span class="hobby-symbol">✦</span>
+                <h3 data-i18n="sportsTitle">スポーツ</h3>
+                <p data-i18n="sportsText">
+                    バドミントンをはじめ、さまざまなスポーツを楽しんでいます。
+                    体を動かすことは良い気分転換にもなっています。
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- UNIVERSITY -->
+    <section class="section university-section" id="university">
+
+        <div class="section-heading light-heading">
+            <p class="section-kicker">03 / CAMPUS LIFE</p>
+            <h2 data-i18n="universityTitle">
+                台湾での大学生活
+            </h2>
+        </div>
+
+        <div class="university-layout">
+
+            <div class="year-mark">2027</div>
+
+            <div class="university-copy">
+
+                <p data-i18n="universityText">
+                    現在は台湾の大学で学んでいます。
+                    授業や日常生活を通して、専門分野の知識に加え、
+                    異なる文化や価値観に触れる経験も重ねています。
+                    2027年6月の卒業を予定しています。
+                </p>
+
+                <div class="graduation-note">
+                    <span data-i18n="graduationLabel">
+                        EXPECTED GRADUATION
+                    </span>
+                    <strong data-i18n="graduationDate">
+                        JUNE 2027
+                    </strong>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- MY PROJECTS -->
+    <section class="section projects-section" id="projects">
+
+        <div class="section-heading">
+            <p class="section-kicker">04 / MY WORKS</p>
+            <h2 data-i18n="projectsTitle">
+                制作したWebサイト
+            </h2>
+        </div>
+
+        <p class="section-intro" data-i18n="projectsIntro">
+            これまでに制作したWebサイトを紹介します。
+            今後も新しい作品を随時追加していく予定です。
+        </p>
+
+        <!-- JavaScriptから自動的にカードを表示 -->
+        <div class="projects-grid" id="projectsList"></div>
+
+    </section>
+
+
+    <!-- MIYAZAKI -->
+    <section class="section miyazaki-section" id="miyazaki">
+
+        <div class="section-heading">
+            <p class="section-kicker">05 / LOCAL GUIDE</p>
+            <h2 data-i18n="miyazakiTitle">
+                宮崎県の紹介
+            </h2>
+        </div>
+
+        <p class="miyazaki-intro" data-i18n="miyazakiIntro">
+            宮崎県は九州の南東部に位置し、
+            温暖な気候と豊かな自然に恵まれた地域です。
+        </p>
+
+        <div class="miyazaki-grid">
+
+            <article class="place-card">
+
+                <img
+                    src="images/takachiho-gorge.jpg"
+                    alt="高千穂峡"
+                >
+
+                <div class="place-copy">
+
+                    <p class="place-tag" data-i18n="natureTag">
+                        NATURE
+                    </p>
+
+                    <h3 data-i18n="takachihoTitle">
+                        高千穂峡
+                    </h3>
+
+                    <p data-i18n="takachihoText">
+                        高千穂峡は柱状節理の断崖と滝が
+                        印象的な宮崎県を代表する景勝地です。
+                    </p>
+
+                </div>
+            </article>
+
+
+            <article class="place-card">
+
+                <img
+                    src="images/miyazaki-food.jpg"
+                    alt="宮崎の食文化"
+                >
+
+                <div class="place-copy">
+
+                    <p class="place-tag" data-i18n="foodTag">
+                        FOOD CULTURE
+                    </p>
+
+                    <h3 data-i18n="foodTitle">
+                        宮崎の食文化
+                    </h3>
+
+                    <p data-i18n="foodText">
+                        チキン南蛮や地鶏料理など、
+                        宮崎ならではの味を楽しめます。
+                    </p>
+
+                </div>
+            </article>
+
+        </div>
+
+        <p class="miyazaki-note" data-i18n="miyazakiNote">
+            自然、食、観光など、宮崎県には訪れる人を
+            惹きつける多彩な魅力があります。
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <p class="footer-name">KUWAHATA HIRONORI</p>
+
+    <p>
+        © <span id="year"></span>
+        Kuwahata Hironori. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

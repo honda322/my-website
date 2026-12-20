@@ -1,0 +1,816 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --navy: #123b63;
+    --blue: #1e5b91;
+    --teal: #20b6a5;
+    --cream: #f6f3ec;
+    --ink: #172434;
+    --muted: #647384;
+    --white: #ffffff;
+    --yellow: #f2c94c;
+    --red: #e65b4f;
+}
+
+/* BASIC */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    color: var(--ink);
+    background: var(--cream);
+    font-family: "Noto Sans JP", sans-serif;
+    line-height: 1.85;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* HEADER */
+
+.site-header {
+    min-height: 74px;
+    padding: 12px 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #e5e9ed;
+
+    position: sticky;
+    top: 0;
+    z-index: 20;
+
+    backdrop-filter: blur(12px);
+}
+
+.brand {
+    color: var(--navy);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.main-nav a {
+    color: #34495d;
+    font-size: 12px;
+    font-weight: 700;
+    transition: color 0.2s;
+}
+
+.main-nav a:hover {
+    color: var(--teal);
+}
+
+#language {
+    padding: 9px 13px;
+    border: 1px solid #d6dfe7;
+    border-radius: 999px;
+
+    background: #f5f8fb;
+    color: var(--navy);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 520px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 10%;
+    overflow: hidden;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 31, 57, 0.88),
+            rgba(7, 31, 57, 0.55),
+            rgba(7, 31, 57, 0.2)
+        ),
+        linear-gradient(
+            135deg,
+            #173e68,
+            #4b7190 55%,
+            #e0a17c
+        );
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+
+    width: 390px;
+    height: 390px;
+
+    right: 7%;
+    top: 12%;
+
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+
+    width: 230px;
+    height: 230px;
+
+    right: 17%;
+    top: 28%;
+
+    border: 1px solid rgba(255,255,255,0.4);
+    transform: rotate(35deg);
+}
+
+.hero-content {
+    max-width: 680px;
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    color: #8fe4d9;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+
+.hero-name {
+    margin-top: 8px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 21px;
+}
+
+.hero-description {
+    max-width: 570px;
+    margin: 22px 0 30px;
+    color: #f0f4f7;
+    font-size: 15px;
+}
+
+.primary-button {
+    display: inline-block;
+
+    padding: 12px 24px;
+
+    background: var(--teal);
+    color: #062e3a;
+
+    border-radius: 999px;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    transition: 0.2s;
+}
+
+.primary-button:hover {
+    transform: translateY(-3px);
+    background: #55d2c2;
+}
+
+.hero-decoration {
+    position: absolute;
+    right: 15%;
+    bottom: 15%;
+
+    width: 120px;
+    height: 120px;
+
+    display: grid;
+    place-items: center;
+
+    border: 2px solid rgba(255,255,255,0.6);
+    border-radius: 50%;
+
+    color: white;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+
+    transform: rotate(12deg);
+}
+
+
+/* COMMON SECTION */
+
+.section {
+    padding: 88px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-kicker {
+    color: var(--teal);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: clamp(27px, 4vw, 38px);
+}
+
+.section-heading h2::after {
+    content: "";
+    display: block;
+
+    width: 74px;
+    height: 4px;
+
+    background: var(--teal);
+    margin: 13px auto 0;
+}
+
+.section-intro {
+    max-width: 700px;
+    text-align: center;
+
+    margin: -12px auto 32px;
+
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* ABOUT */
+
+.about-section {
+    background: white;
+}
+
+.profile-layout {
+    max-width: 920px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 245px 1fr;
+    gap: 58px;
+
+    align-items: center;
+}
+
+.profile-monogram {
+    width: 220px;
+    aspect-ratio: 1;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 28px;
+
+    background: linear-gradient(
+        140deg,
+        #d8efff,
+        #b8f1dc
+    );
+
+    color: var(--navy);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 76px;
+    font-weight: 700;
+
+    box-shadow: 0 18px 40px rgba(22,66,99,0.1);
+}
+
+.profile-copy h3 {
+    color: var(--navy);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.profile-copy > p {
+    color: #4d5c6b;
+    font-size: 14px;
+}
+
+.profile-facts {
+    margin-top: 24px;
+    border-top: 1px solid #e4eaf0;
+}
+
+.profile-facts div {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 12px;
+
+    padding: 10px 0;
+    border-bottom: 1px solid #e4eaf0;
+
+    font-size: 14px;
+}
+
+.profile-facts dt {
+    color: var(--blue);
+    font-weight: 700;
+}
+
+
+/* HOBBIES */
+
+.hobbies-section {
+    background: var(--cream);
+}
+
+.hobby-grid {
+    max-width: 1040px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.hobby-card {
+    min-height: 245px;
+    padding: 25px 21px;
+
+    border-radius: 17px;
+
+    box-shadow: 0 10px 28px rgba(26,53,77,0.07);
+
+    transition: transform 0.2s;
+}
+
+.hobby-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-yellow {
+    background: #f7e7a9;
+}
+
+.card-blue {
+    background: #dceafa;
+}
+
+.card-red {
+    background: #f7dcd6;
+}
+
+.card-cream {
+    background: white;
+}
+
+.hobby-symbol {
+    display: inline-grid;
+    place-items: center;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 13px;
+    background: rgba(255,255,255,0.65);
+
+    color: var(--navy);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+.hobby-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.hobby-card p {
+    color: #536170;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* UNIVERSITY */
+
+.university-section {
+    color: white;
+    background: linear-gradient(
+        125deg,
+        #123b63,
+        #1e5b91
+    );
+}
+
+.light-heading h2 {
+    color: white;
+}
+
+.light-heading .section-kicker {
+    color: #8fe4d9;
+}
+
+.university-layout {
+    max-width: 920px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 45px;
+
+    align-items: center;
+}
+
+.year-mark {
+    color: var(--yellow);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(70px, 10vw, 130px);
+    font-weight: 700;
+
+    line-height: 1;
+    letter-spacing: -8px;
+}
+
+.university-copy p {
+    color: #e3edf5;
+    font-size: 14px;
+}
+
+.graduation-note {
+    margin-top: 25px;
+    padding: 15px 18px;
+
+    border: 1px solid rgba(255,255,255,0.45);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.graduation-note span {
+    color: #a8dcd7;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.graduation-note strong {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 25px;
+}
+
+
+/* PROJECTS */
+
+.projects-section {
+    background: #f2f6fa;
+}
+
+.projects-grid {
+    max-width: 1040px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.project-card {
+    min-height: 230px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: white;
+
+    border: 1px solid #e4eaf0;
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 28px rgba(26,53,77,0.07);
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 35px rgba(26,53,77,0.12);
+}
+
+.project-number {
+    padding: 20px 22px 0;
+
+    color: var(--teal);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.project-content {
+    padding: 15px 22px 22px;
+    flex: 1;
+}
+
+.project-content h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.project-subtitle {
+    color: var(--blue) !important;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px !important;
+    margin-bottom: 12px;
+}
+
+.project-description {
+    color: #596878;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.project-link {
+    display: inline-block;
+
+    margin-top: 20px;
+    padding: 10px 20px;
+
+    background: var(--navy);
+    color: white;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: background 0.2s;
+}
+
+.project-link:hover {
+    background: var(--teal);
+    color: var(--navy);
+}
+
+.project-link.disabled {
+    background: #e9edf1;
+    color: #8793a0;
+    cursor: default;
+    pointer-events: none;
+}
+
+
+/* MIYAZAKI */
+
+.miyazaki-section {
+    background: white;
+}
+
+.miyazaki-intro {
+    max-width: 800px;
+    margin: -10px auto 35px;
+
+    text-align: center;
+
+    color: #526171;
+    font-size: 14px;
+}
+
+.miyazaki-grid {
+    max-width: 1040px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.place-card {
+    overflow: hidden;
+
+    border-radius: 18px;
+    background: #f7f9fb;
+
+    box-shadow: 0 12px 32px rgba(20,55,82,0.08);
+}
+
+.place-card img {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+    background: #d9e9ef;
+}
+
+.place-copy {
+    padding: 22px 24px 25px;
+}
+
+.place-tag {
+    color: var(--teal);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.place-copy h3 {
+    margin: 5px 0 8px;
+
+    color: var(--navy);
+    font-size: 21px;
+}
+
+.place-copy p:last-child {
+    color: #596878;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.miyazaki-note {
+    max-width: 900px;
+    margin: 28px auto 0;
+
+    text-align: center;
+
+    color: var(--blue);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* FOOTER */
+
+.site-footer {
+    padding: 28px 20px;
+
+    text-align: center;
+
+    background: #102f4c;
+    color: #dbe6ee;
+
+    font-size: 11px;
+}
+
+.footer-name {
+    margin-bottom: 4px;
+
+    color: white;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .site-header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 12px 18px;
+    }
+
+    .profile-layout {
+        grid-template-columns: 180px 1fr;
+        gap: 32px;
+    }
+
+    .profile-monogram {
+        width: 170px;
+        font-size: 60px;
+    }
+
+    .hobby-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .site-header {
+        padding: 12px 18px;
+    }
+
+    .brand {
+        font-size: 12px;
+    }
+
+    .main-nav {
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+
+    .main-nav a {
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 55px 25px;
+    }
+
+    .hero-decoration {
+        width: 80px;
+        height: 80px;
+        font-size: 23px;
+        right: 8%;
+        bottom: 8%;
+    }
+
+    .section {
+        padding: 65px 22px;
+    }
+
+    .profile-layout,
+    .university-layout,
+    .miyazaki-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-monogram {
+        width: 145px;
+        font-size: 52px;
+        margin: auto;
+    }
+
+    .profile-facts div {
+        grid-template-columns: 95px 1fr;
+    }
+
+    .hobby-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hobby-card {
+        min-height: 0;
+    }
+
+    .year-mark {
+        font-size: 78px;
+    }
+}
